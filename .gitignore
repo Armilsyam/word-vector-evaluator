@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+env/
+__pycache__/
+
+# Model files & Datasets
+*.bin
+*.vec
+*.model
+*.npy
+*.txt
+!requirements.txt
